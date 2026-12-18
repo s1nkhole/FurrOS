@@ -269,11 +269,11 @@ Type = Package
 Target = glibc
 
 [Action]
-Description = Generating FurrOS locales (en, ru, pl, es)...
+Description = Generating FurrOS locales (en, ru, pl, es, de)...
 When = PostTransaction
 Depends = glibc
 Depends = sh
-Exec = /bin/sh -c "printf 'en_US.UTF-8 UTF-8\nru_RU.UTF-8 UTF-8\npl_PL.UTF-8 UTF-8\nes_ES.UTF-8 UTF-8\n' >> /etc/locale.gen && locale-gen"
+Exec = /bin/sh -c "printf 'en_US.UTF-8 UTF-8\nru_RU.UTF-8 UTF-8\npl_PL.UTF-8 UTF-8\nes_ES.UTF-8 UTF-8\nde_DE.UTF-8 UTF-8\n' >> /etc/locale.gen && locale-gen"
 EOF
 sed -i 's/^HOOKS=(base udev /HOOKS=(base udev plymouth /' "$AIR/etc/mkinitcpio.conf.d/archiso.conf"
 grep -q plymouth "$AIR/etc/mkinitcpio.conf.d/archiso.conf" || { echo "plymouth hook not added"; exit 1; }

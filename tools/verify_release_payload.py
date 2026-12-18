@@ -34,7 +34,7 @@ BRANDING_FILES = (
     "etc/systemd/user/furros-update-check.timer",
 )
 LOCALES = tuple(
-    f"usr/share/locale/{lang}/LC_MESSAGES/furros-update.mo" for lang in ("es", "pl", "ru")
+    f"usr/share/locale/{lang}/LC_MESSAGES/furros-update.mo" for lang in ("de", "es", "pl", "ru")
 )
 FURRBOOT_FILES = {
     "usr/bin/furrboot-install": "furrboot-install",

@@ -1,0 +1,67 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "System updates are available."
+msgstr "Systemaktualisierungen sind verfügbar."
+
+msgid "Open a terminal and run furros-update."
+msgstr "Öffne ein Terminal und führe furros-update aus."
+
+msgid "A retired FurrOS signing key is still configured. Migrate from a separately trusted release before updating."
+msgstr "Es ist noch ein zurückgezogener FurrOS-Signaturschlüssel konfiguriert. Führe vor dem Aktualisieren die Migration über ein separat als vertrauenswürdig geprüftes Release durch."
+
+msgid "Updating system packages…"
+msgstr "Aktualisiere Systempakete…"
+
+msgid "Installing missing live wallpaper components:"
+msgstr "Installiere fehlende Komponenten für animierte Hintergrundbilder:"
+
+msgid "System update failed. Read the pacman output before retrying."
+msgstr "Die Systemaktualisierung ist fehlgeschlagen. Lies die pacman-Ausgabe, bevor du es erneut versuchst."
+
+msgid "Updating AUR packages…"
+msgstr "Aktualisiere AUR-Pakete…"
+
+msgid "Updating Flatpak applications…"
+msgstr "Aktualisiere Flatpak-Anwendungen…"
+
+msgid "Configuration files to review:"
+msgstr "Zu prüfende Konfigurationsdateien:"
+
+msgid "Update finished."
+msgstr "Aktualisierung abgeschlossen."
+
+msgid "Could not check pacman updates."
+msgstr "pacman-Updates konnten nicht geprüft werden."
+
+msgid "--check counts pacman updates only. A full update also runs yay and Flatpak when installed."
+msgstr "--check zählt nur pacman-Updates. Eine vollständige Aktualisierung führt außerdem yay und Flatpak aus, sofern installiert."
+
+msgid "Could not read the pacman configuration."
+msgstr "Die pacman-Konfiguration konnte nicht gelesen werden."
+
+msgid "The FurrOS repository requires trusted signatures for its packages and database. Check SigLevel in pacman.conf."
+msgstr "Das FurrOS-Repository verlangt vertrauenswürdige Signaturen für seine Pakete und die Datenbank. Prüfe SigLevel in der pacman.conf."
+
+msgid "Mount the boot filesystem listed in fstab before updating."
+msgstr "Binde vor dem Aktualisieren das in der fstab aufgeführte Boot-Dateisystem ein."
+
+msgid "Reboot into your installed system before updating."
+msgstr "Starte vor dem Aktualisieren in dein installiertes System neu."
+
+msgid "AUR updates require an ordinary user. Run yay -Sua as that user."
+msgstr "AUR-Updates erfordern einen normalen Benutzer. Führe yay -Sua als dieser Benutzer aus."
+
+msgid "AUR update failed. Read the yay output before retrying."
+msgstr "Die AUR-Aktualisierung ist fehlgeschlagen. Lies die yay-Ausgabe, bevor du es erneut versuchst."
+
+msgid "Flatpak update failed. Read the Flatpak output before retrying."
+msgstr "Die Flatpak-Aktualisierung ist fehlgeschlagen. Lies die Flatpak-Ausgabe, bevor du es erneut versuchst."
+
+msgid "Could not check for new configuration files."
+msgstr "Es konnte nicht nach neuen Konfigurationsdateien gesucht werden."
+
+msgid "System packages were updated. One or more later steps failed."
+msgstr "Die Systempakete wurden aktualisiert. Ein oder mehrere spätere Schritte sind fehlgeschlagen."

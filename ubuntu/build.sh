@@ -319,6 +319,7 @@ en_US.UTF-8 UTF-8
 ru_RU.UTF-8 UTF-8
 pl_PL.UTF-8 UTF-8
 es_ES.UTF-8 UTF-8
+de_DE.UTF-8 UTF-8
 EOF
 in_chroot locale-gen
 printf 'LANG=ru_RU.UTF-8\n' > "$AIR/etc/default/locale"
